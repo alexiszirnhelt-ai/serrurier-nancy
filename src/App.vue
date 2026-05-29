@@ -4,6 +4,7 @@ import TheHero from '@/components/TheHero.vue'
 import TheTrustBar from '@/components/TheTrustBar.vue'
 import TheServices from '@/components/TheServices.vue'
 import TheZone from '@/components/TheZone.vue'
+import TheAvis from '@/components/TheAvis.vue'
 </script>
 
 <template>
@@ -13,6 +14,7 @@ import TheZone from '@/components/TheZone.vue'
     <TheTrustBar />
     <TheServices />
     <TheZone />
+    <TheAvis />
   </main>
 </template>
 
