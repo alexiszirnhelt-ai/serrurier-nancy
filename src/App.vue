@@ -7,6 +7,7 @@ import TheZone from '@/components/TheZone.vue'
 import TheAvis from '@/components/TheAvis.vue'
 import TheFaq from '@/components/TheFaq.vue'
 import TheContact from '@/components/TheContact.vue'
+import TheFooter from '@/components/TheFooter.vue'
 </script>
 
 <template>
@@ -20,6 +21,7 @@ import TheContact from '@/components/TheContact.vue'
     <TheFaq />
     <TheContact />
   </main>
+  <TheFooter />
 </template>
 
 <style scoped></style>
