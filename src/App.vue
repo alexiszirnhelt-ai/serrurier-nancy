@@ -11,8 +11,14 @@ import TheFooter from '@/components/TheFooter.vue'
 </script>
 
 <template>
+  <a
+    href="#main"
+    class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:shadow"
+  >
+    Aller au contenu
+  </a>
   <TheHeader />
-  <main>
+  <main id="main">
     <TheHero />
     <TheTrustBar />
     <TheServices />
