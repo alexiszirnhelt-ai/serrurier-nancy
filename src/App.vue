@@ -5,6 +5,7 @@ import TheTrustBar from '@/components/TheTrustBar.vue'
 import TheServices from '@/components/TheServices.vue'
 import TheZone from '@/components/TheZone.vue'
 import TheAvis from '@/components/TheAvis.vue'
+import TheFaq from '@/components/TheFaq.vue'
 </script>
 
 <template>
@@ -15,6 +16,7 @@ import TheAvis from '@/components/TheAvis.vue'
     <TheServices />
     <TheZone />
     <TheAvis />
+    <TheFaq />
   </main>
 </template>
 
