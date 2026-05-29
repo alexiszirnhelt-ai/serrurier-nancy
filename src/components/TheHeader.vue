@@ -1,5 +1,5 @@
 <template>
-  <header class="bg-white border-b border-gray-200">
+  <header class="sticky top-0 z-50 bg-white border-b border-gray-200">
     <div class="mx-auto max-w-6xl px-4 py-4 flex items-center justify-between">
       <span class="text-xl font-bold text-gray-900">Serrurier Nancy</span>
 
